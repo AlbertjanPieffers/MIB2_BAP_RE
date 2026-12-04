@@ -1,0 +1,53 @@
+device,persistence_id,enable_parameter,bus_parameter,configuration_index,external_lsg_id,external_platform,wire_lsg_id,status
+Air conditioning (master),27263191,400,401,0x01,0x01,PQ,,configuration_observed; external_name_match
+Air conditioning (slave1),27263191,402,403,0x02,0x02,PQ,,configuration_observed; external_name_match
+Auxiliary heating,27263191,404,405,0x03,0x03,PQ,,configuration_observed; external_name_match
+Headup display (HUD),27263191,406,407,0x04,0x04,MQB,,configuration_observed; external_name_match
+Adaptive cruise control (ACC),27263191,408,409,0x05,0x05,PQ,,configuration_observed; external_name_match
+Air suspension,27263191,410,411,0x06,,,,configuration_observed
+Tyre pressure system (RKA/RDK),27263191,412,413,0x07,0x07,PQ,,configuration_observed; external_name_match
+Interior light,27263191,414,415,0x08,0x08,PQ,,configuration_observed; external_name_match
+Exterior light,27263191,416,417,0x09,0x09,PQ,,configuration_observed; external_name_match
+Parking system (PDC/OPS),27263191,418,419,0x0A,0x0A,PQ,,configuration_observed; external_name_match
+Video parking system (VPS/RVC),27263191,420,421,0x0B,0x0B,PQ,,configuration_observed; external_name_match
+Wiper,27263191,422,423,0x0C,0x0C,PQ,,configuration_observed; external_name_match
+Central locking (ZV),27263191,424,425,0x0D,0x0D,PQ,,configuration_observed; external_name_match
+Mirror,27263191,426,427,0x0E,0x0E,PQ,,configuration_observed; external_name_match
+On-board computer (BCMFA),27263191,428,429,0x0F,0x0F,MQB,,configuration_observed; external_name_match
+Driver seat (master),27263191,430,431,0x10,0x10,PQ,,configuration_observed; external_name_match
+Clock,27263191,432,433,0x11,0x11,MQB,,configuration_observed; external_name_match
+Service interval (SIA),27263191,434,435,0x12,0x12,MQB,,configuration_observed; external_name_match
+Unitmaster (ZEM),27263191,436,437,0x13,0x13,MQB,,configuration_observed; external_name_match
+Uni. garage door opener (UGDO),27263191,438,439,0x14,0x14,MQB,,configuration_observed; external_name_match
+Compass,27263191,440,441,0x15,,,,configuration_observed
+Air conditioning (slave2),27263191,442,443,0x16,,,,configuration_observed
+FPA (Charisma),27263191,444,445,0x17,0x17,PQ,,configuration_observed; external_name_match
+Nightvision,27263191,446,447,0x18,,,,configuration_observed
+Lane dep. warning (LDW/HCA),27263191,448,449,0x19,0x19,PQ,,configuration_observed; external_name_match
+Lane change assist (SWA),27263191,450,451,0x1A,0x1A,PQ,,configuration_observed; external_name_match
+Front assist (AWV),27263191,452,453,0x1B,0x1B,PQ,,configuration_observed; external_name_match
+Hybrid,27263191,454,455,0x1C,0x1C,MQB,,configuration_observed; external_name_match
+Sideview camera,27263191,456,457,0x1D,,,,configuration_observed
+Reversible belt tightener (RGS),27263191,458,459,0x1E,0x1F,MQB,,configuration_observed; external_name_match
+Passanger seat (slave),27263191,460,461,0x1F,0x20,PQ,,configuration_observed; external_name_match
+Traffic sign detection (VZE),27263191,462,463,0x20,0x21,PQ,,configuration_observed; external_name_match
+Weariness recognition (MKE),27263191,464,465,0x21,0x22,PQ,,configuration_observed; external_name_match
+Think.blue (BCmE),27263191,466,467,0x22,0x23,MQB,,configuration_observed; external_name_match
+Tilt angle,27263191,468,469,0x23,,,,configuration_observed
+Battery management,27263191,470,471,0x24,0x25,MQB,,configuration_observed; external_name_match
+Brake,27263191,472,473,0x25,0x26,MQB,,configuration_observed; external_name_match
+Start-Stop,27263191,474,475,0x26,0x27,MQB,,configuration_observed; external_name_match
+TV-Tuner,27263191,476,477,0x27,,,,configuration_observed
+Amplifier,27263191,478,479,0x28,0x2D,PQ,,configuration_observed; external_name_match
+Rear seat entertainment (RSE),27263191,480,481,0x29,,,,configuration_observed
+eCall,27263191,482,483,0x2A,0x33,PQ,,configuration_observed; external_name_match
+MFL-joker-key,27263191,484,485,0x2B,,,,configuration_observed
+Special functions,27263191,486,487,0x2C,,,,configuration_observed
+Trailer assist (ARA),27263191,488,489,0x2D,,,,configuration_observed
+Extended network interface (ENI),27263191,490,491,0x2E,0x37,PQ,,configuration_observed; external_name_match
+Range data,27263191,492,493,0x2F,0x39,MQB,,configuration_observed; external_name_match
+Pedestrian assist,27263191,494,495,0x30,0x3A,MQB,,configuration_observed; external_name_match
+Seat pneumatic,27263191,496,497,0x31,,,,configuration_observed
+Efficiency assist (PEA),27263191,498,499,0x32,0x3C,MQB,,configuration_observed; external_name_match
+ExBox,27263191,500,501,0x33,,,,configuration_observed
+Display configuration,27263191,502,503,0x34,0x45,MQB,,configuration_observed; external_name_match

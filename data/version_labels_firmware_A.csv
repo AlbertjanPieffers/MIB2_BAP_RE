@@ -1,0 +1,10 @@
+name,platform_namespace,address,target_address,value,interpretation
+vw::cri::mib2::aBAPCarAirCondition::version_ClimateZone2,mib2,4090756,3452883,4.60,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarAirCondition::version_ClimateZone,mib2,4090752,3452883,4.60,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarComfort_Homelink::version_HomeLink,mib2,4090764,3452924,2.10,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarDriverAssistance_PedAssist::version_PedestrianAssist,mib2,4090768,3443176,1.10,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mibpq::aBAPCarAirCondition::version_Klima2,mibpq,4090784,3453192,INVALID,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarAuxHeaterCooler::version_ParkHeater,mib2,4090760,3452924,2.10,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarKombi_HUD::version_HeadUpDisplay,mib2,4090776,3453108,1.30,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mibpq::aBAPCarAirCondition::version_Klima,mibpq,4090780,3453192,INVALID,Stored version label; not proven wire-level BAP or DF version
+vw::cri::mib2::aBAPCarKombi_DisplayConfig::version_DisplayConfig,mib2,4090772,3453108,1.30,Stored version label; not proven wire-level BAP or DF version

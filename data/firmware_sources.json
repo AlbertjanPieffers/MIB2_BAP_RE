@@ -1,0 +1,14 @@
+[
+  {
+    "id": "A",
+    "size": 3049392,
+    "sha256": "05f49e62e75b33fb6c12ce671ca7b05e020f06f4d9c3b92cc3e2dd2fa763c114",
+    "platform_context": "PQ MIB2 (user supplied)"
+  },
+  {
+    "id": "B",
+    "size": 2914668,
+    "sha256": "9e6773a040e78695b327c41983ae934567dc0a241cb66b3e2e1df5a3d7aa1565",
+    "platform_context": "PQ MIB2 (user supplied)"
+  }
+]
